@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ملخص عن HTML و CSS و JavaScript</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <h1>HTML و CSS و JavaScript</h1>
+      <p>ملخص بسيط عن أساسيات بناء صفحات الويب</p>
+    </header>
+
+    <nav class="menu">
+      <a href="#html">HTML</a>
+      <a href="#css">CSS</a>
+      <a href="#javascript">JavaScript</a>
+      <a href="#references">المراجع</a>
+    </nav>
+
+    <main class="container">
+      <section id="html" class="card">
+        <h2>ما هي HTML؟</h2>
+        <p>
+          HTML هي لغة ترميز تستخدم لبناء هيكل صفحة الويب. نستخدمها لكتابة
+          العناوين والفقرات والروابط والصور والجداول.
+        </p>
+        <p>
+          تتكون الصفحة من عناصر، ولكل عنصر وظيفة معينة. مثلًا نستخدم h1 للعناوين
+          الرئيسية و p للفقرات و a للروابط.
+        </p>
+        <button id="welcomeButton">اضغط لرسالة ترحيب</button>
+        <p id="welcomeMessage"></p>
+      </section>
+
+      <section id="css" class="card">
+        <h2>ما هي CSS؟</h2>
+        <p>
+          CSS هي اللغة التي نستخدمها لتنسيق شكل صفحة الويب. من خلالها نغير
+          الألوان والخطوط والمسافات وحجم العناصر وطريقة ترتيبها.
+        </p>
+        <p>
+          يمكن كتابة CSS في ملف منفصل وربطه بصفحة HTML، وهذا يجعل الكود أكثر
+          ترتيبًا وأسهل في التعديل.
+        </p>
+      </section>
+
+      <section id="javascript" class="card">
+        <h2>ما هي JavaScript؟</h2>
+        <p>
+          JavaScript هي لغة برمجة تضيف التفاعل إلى صفحات الويب. يمكن استخدامها
+          عند الضغط على زر أو تغيير نص أو إظهار وإخفاء جزء من الصفحة.
+        </p>
+        <p>
+          في هذه الصفحة استخدمنا JavaScript لعرض رسالة ترحيب وتغيير لون الخلفية
+          عند الضغط على الأزرار.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>كيف تعمل اللغات معًا؟</h2>
+        <div class="uses-list">
+          <div class="use-box">
+            <h3>HTML</h3>
+            <p>تحدد محتوى الصفحة وهيكلها الأساسي.</p>
+          </div>
+          <div class="use-box">
+            <h3>CSS</h3>
+            <p>تحدد شكل الصفحة وطريقة ظهور العناصر.</p>
+          </div>
+          <div class="use-box">
+            <h3>JavaScript</h3>
+            <p>تجعل الصفحة تفاعلية وتستجيب لتصرفات المستخدم.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="references" class="card">
+        <h2>المراجع ومصادر التعلم</h2>
+        <p>تمت الاستفادة من الشروحات والأمثلة الموجودة في المواقع التالية:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>الموضوع</th>
+              <th>المصدر</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>HTML</td>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax"
+                  target="_blank"
+                  >MDN Web Docs</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>CSS</td>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics"
+                  target="_blank"
+                  >MDN Web Docs</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>JavaScript</td>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting"
+                  target="_blank"
+                  >MDN Web Docs</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>شروحات وأمثلة إضافية</td>
+              <td>
+                <a href="https://www.w3schools.com/" target="_blank"
+                  >W3Schools</a
+                >
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <button id="colorButton">تغيير لون الخلفية</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>إعداد الطالبة - إيمان عمرو صلاح</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
